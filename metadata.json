@@ -1,0 +1,6 @@
+{
+  "name": "Task Manager",
+  "description": "A complete, modern full-stack task management application with dashboard stats, JWT authentication, and role-based access control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
